@@ -1,0 +1,37 @@
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\components\ui\command.tsx:24 - An interface declaring no members is equivalent to its supertype.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\components\ui\textarea.tsx:5 - An interface declaring no members is equivalent to its supertype.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\contexts\AuthContext.tsx:87 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\contexts\AuthContext.tsx:151 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\contexts\AuthContext.tsx:231 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\contexts\AuthContext.tsx:261 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\PublicIssues.tsx:14 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\admin\AnnouncementsManagement.tsx:14 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\admin\ComplaintDetail.tsx:18 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\admin\LeaveRequests.tsx:11 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\admin\LeaveRequests.tsx:12 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\admin\LeaveRequests.tsx:26 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\admin\ManageComplaints.tsx:10 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Announcements.tsx:12 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Complaints.tsx:17 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Dashboard.tsx:30 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Dashboard.tsx:31 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Dashboard.tsx:32 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Dashboard.tsx:302 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Dashboard.tsx:303 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Dashboard.tsx:304 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Dashboard.tsx:373 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Dashboard.tsx:394 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Dashboard.tsx:436 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\LeaveRequests.tsx:16 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\PublicIssues.tsx:13 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\ComplaintDetails.tsx:17 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\ComplaintDetails.tsx:70 - 'deptName' is never reassigned. Use 'const' instead.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\Dashboard.tsx:14 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\Dashboard.tsx:16 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\LeavePermission.tsx:26 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\MyComplaints.tsx:16 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\MyComplaints.tsx:21 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\MyComplaints.tsx:90 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\SubmitComplaint.tsx:29 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\SubmitComplaint.tsx:30 - Unexpected any. Specify a different type.
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\SubmitComplaint.tsx:31 - Unexpected any. Specify a different type.

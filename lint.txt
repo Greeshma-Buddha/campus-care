@@ -1,0 +1,100 @@
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\components\ui\badge.tsx
+  29:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\components\ui\button.tsx
+  47:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\components\ui\command.tsx
+  24:11  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\components\ui\form.tsx
+  129:10  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\components\ui\navigation-menu.tsx
+  111:3  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\components\ui\sidebar.tsx
+  636:3  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\components\ui\sonner.tsx
+  27:19  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\components\ui\textarea.tsx
+  5:18  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\components\ui\toggle.tsx
+  37:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\contexts\AuthContext.tsx
+   33:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  142:19  error    Unexpected any. Specify a different type                                                                                        @typescript-eslint/no-explicit-any
+  222:19  error    Unexpected any. Specify a different type                                                                                        @typescript-eslint/no-explicit-any
+  252:19  error    Unexpected any. Specify a different type                                                                                        @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\lib\email.ts
+   6:52  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  36:58  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\PublicIssues.tsx
+  16:40  error  Unexpected any. Specify a different type          @typescript-eslint/no-explicit-any
+  33:9   error  'query' is never reassigned. Use 'const' instead  prefer-const
+  47:38  error  Unexpected any. Specify a different type          @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\Register.tsx
+  199:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\admin\AnnouncementsManagement.tsx
+  14:54  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\admin\ComplaintDetail.tsx
+  18:46  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\admin\LeaveRequests.tsx
+  11:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  12:48  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  26:43  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  69:26  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\admin\ManageComplaints.tsx
+  10:48  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\staff\Dashboard.tsx
+   16:48  error    Unexpected any. Specify a different type                                                                      @typescript-eslint/no-explicit-any
+   17:54  error    Unexpected any. Specify a different type                                                                      @typescript-eslint/no-explicit-any
+   21:6   warning  React Hook useEffect has a missing dependency: 'fetchData'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+   89:23  error    Unexpected any. Specify a different type                                                                      @typescript-eslint/no-explicit-any
+  116:60  error    Unexpected any. Specify a different type                                                                      @typescript-eslint/no-explicit-any
+  171:60  error    Unexpected any. Specify a different type                                                                      @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\Dashboard.tsx
+   14:48  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   16:54  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  108:41  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  110:45  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  120:49  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\LeavePermission.tsx
+   26:52  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  100:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\MyComplaints.tsx
+  12:48  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\Profile.tsx
+  50:42  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  52:68  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\src\pages\student\SubmitComplaint.tsx
+  29:46  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  30:46  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  31:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  58:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  82:26  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\grees\OneDrive\Desktop\DTI\campus-companion\tailwind.config.ts
+  69:13  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+✖ 48 problems (39 errors, 9 warnings)
+  1 error and 0 warnings potentially fixable with the `--fix` option.
+
